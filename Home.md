@@ -2,27 +2,28 @@
 
 ## Description
 
-Split sounds in different tracks with an artificial intelligence.
+Split sounds in different tracks using artificial intelligence. And play the different tracks in the browser.
+The first objective is to obtain an MVP and if possible implement the V.1 specifications
 
 ## Specifications
 
 ### MVP
 
-* Import a sound
+* Upload a sound
 * Split a sound in different tracks (via [deezer/spleeter AI](https://github.com/deezer/spleeter))
 * Display the split tracks in the browser
 * Play the track(s)
     * Mute track(s)
 * Save sounds and split sounds in the database (by user)
 
-### Main
+### V.1
 
 * Customisable tracks with effects
     * Effects list
     * Save the tracks with their effects and values in the database
 * Download split tracks
 
-### Secondary
+### V.1.1
 
 * Customisable layout (drag & drop)
 * Stereo
@@ -33,6 +34,8 @@ Split sounds in different tracks with an artificial intelligence.
 * Split sounds tracks
 * Effects
 * Tracks with effects and their values
+
+TODO : UML
 
 ## Dependencies
 
