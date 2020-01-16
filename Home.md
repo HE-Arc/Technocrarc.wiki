@@ -3,7 +3,7 @@
 ## Description
 
 Split sounds in different tracks using artificial intelligence. And play the different tracks in the browser.
-The first objective is to obtain an MVP and if possible implement the V.1 specifications
+The first objective is to obtain a MVP and if possible implement the V.1 specifications
 
 ## Specifications
 
