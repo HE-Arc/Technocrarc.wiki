@@ -27,7 +27,7 @@ Split sounds in different tracks via an artificial intelligence.
 * Customisable layout (drag & drop)
 * Stereo
 
-### Database
+## Database
 
 * Imported sounds
 * Split sounds tracks
