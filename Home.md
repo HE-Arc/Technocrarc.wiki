@@ -18,6 +18,7 @@ Web app to edit music.
 
 ### Optional Specifications
 
+* Integrated keyboard to create sounds (MIDI)
 * Customisable layout
 * AI to split - based on the frequencies - a sound in multiple channels (backend)
 * Sound board
