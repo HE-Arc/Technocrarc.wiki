@@ -9,26 +9,30 @@ Web app to edit music.
 ### Main Specifications
 
 * Import/export a sound
-* Sound edition
- * Effects list (each effect has its own panel configuration)
- * Trim, copy, paste, drag & drop (copy paste full track), keyboard shortcuts 
- * Some effects, like volume, BPM, pitch, reverb, chorus, channel EQ, ...
+* AI to split - based on the frequencies - a sound in multiple channels (backend)
 * Different tracks (each track with its effect configurations)
- * Empty track -> import a sound / create with integrated keyboard (opt. specification)
+ * Add a new track and import a sound in it
 * Audio player (with timeline cursor and loops)
+* Track edition
+ * Effects list (each effect has its own panel configuration)
+ * Some effects, like volume, BPM, pitch, reverb, chorus, channel EQ, ...
 
 ### Optional Specifications
 
-* Integrated keyboard to create sounds (MIDI)
 * Customisable layout (with drag & drop)
-* AI to split - based on the frequencies - a sound in multiple channels (backend)
-* Sound board
- * Import the edited sounds
- * Customisable layout
+* Integrated keyboard to create sounds (MIDI)
 
 ### Bonus Specifications (Technocrarc++)
 
 * Stereo
+* Sound board
+ * Import the edited sounds
+ * Customisable layout
+
+### Database
+
+* Effects
+* Project configuration
 
 ## Dependencies
 
