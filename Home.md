@@ -2,7 +2,7 @@
 
 ## Description
 
-Web app to edit music.
+Split sounds in different tracks via an artificial intelligence.
 
 ## Specifications
 
@@ -26,7 +26,6 @@ Web app to edit music.
 
 * Customisable layout (drag & drop)
 * Stereo
-* Sound board
 
 ### Database
 
