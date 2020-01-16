@@ -1,8 +1,11 @@
 # Technocrarc
 
+Quentin Vallat, Luca Verardo, Jonas Freiburghaus
+
 ## Description
 
-Split sounds in different tracks using artificial intelligence. And play the different tracks in the browser.
+Web application for the 6th semester at HE-Arc. The aim is to split sounds in different tracks using artificial intelligence. And play the different tracks in the browser.  
+
 The first objective is to obtain a MVP and if possible implement the V.1 specifications
 
 ## Specifications
