@@ -14,7 +14,7 @@ Web app to edit music.
  * Trim, copy, paste
  * Some effects, like volume, BPM, pitch, reverb, chorus, channel EQ, ...
 * Different tracks (each track with its effect configurations)
-* Audio player (with timeline cursor)
+* Audio player (with timeline cursor and loops)
 
 ### Optional Specifications
 
