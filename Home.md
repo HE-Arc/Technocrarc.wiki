@@ -1,12 +1,16 @@
-# Description
+# Technocrarc
+
+## Description
 
 Web app to edit music.
 
-# Main Specifications
+## Specifications
+
+### Main Specifications
 
 * AI
 * Sound effects
 
-# Optional Specifications
+### Optional Specifications
 
 * 
