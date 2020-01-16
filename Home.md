@@ -6,36 +6,37 @@ Web app to edit music.
 
 ## Specifications
 
-### Main Specifications
+### MVP
 
-* Import/export a sound
-* AI to split - based on the frequencies - a sound in multiple channels (backend)
-* Different tracks (each track with its effect configurations)
- * Add a new track and import a sound in it
-* Audio player (with timeline cursor and loops)
-* Track edition
- * Effects list (each effect has its own panel configuration)
- * Some effects, like volume, BPM, pitch, reverb, chorus, channel EQ, ...
+* Import a sound
+* Split a sound in different tracks (via [deezer/spleeter AI](https://github.com/deezer/spleeter))
+* Display the split tracks in the browser
+* Play the track(s)
+    * Mute track(s)
+* Save sounds and split sounds in the database (by user)
 
-### Optional Specifications
+### Main
 
-* Customisable layout (with drag & drop)
-* Integrated keyboard to create sounds (MIDI)
+* Customisable tracks with effects
+    * Effects list
+    * Save the tracks with their effects and values in the database
+* Download split tracks
 
-### Bonus Specifications (Technocrarc++)
+### Secondary
 
+* Customisable layout (drag & drop)
 * Stereo
 * Sound board
- * Import the edited sounds
- * Customisable layout
 
 ### Database
 
+* Imported sounds
+* Split sounds tracks
 * Effects
-* Project configuration
+* Tracks with effects and their values
 
 ## Dependencies
 
 * [Django](https://www.djangoproject.com/)
-* [p5.sound](https://p5js.org/reference/#/libraries/p5.sound)
 * [deezer/spleeter](https://github.com/deezer/spleeter)
+* [p5.sound](https://p5js.org/reference/#/libraries/p5.sound)
