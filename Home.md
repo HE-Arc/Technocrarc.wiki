@@ -2,7 +2,7 @@
 
 ## Description
 
-Split sounds in different tracks via an artificial intelligence.
+Split sounds in different tracks with an artificial intelligence.
 
 ## Specifications
 
