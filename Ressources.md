@@ -6,3 +6,4 @@
 * [Celery async task](https://realpython.com/asynchronous-tasks-with-django-and-celery/)
 * [Django websocket](https://medium.com/@ksarthak4ever/django-websockets-and-channels-85b7d5e59dda)
 * [Django channel for long proc](https://www.oddbird.net/2017/04/17/async-notifications/)
+* [Django channels and celery](https://vincenttide.com/blog/1/django-channels-and-celery-example/)
