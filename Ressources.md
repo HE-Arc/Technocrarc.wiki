@@ -5,3 +5,4 @@
 * [Django return multiple files](https://stackoverflow.com/questions/42814732/how-to-return-multiple-files-in-httpresponse-django)
 * [Celery async task](https://realpython.com/asynchronous-tasks-with-django-and-celery/)
 * [Django websocket](https://medium.com/@ksarthak4ever/django-websockets-and-channels-85b7d5e59dda)
+* [Django channel for long proc](https://www.oddbird.net/2017/04/17/async-notifications/)
