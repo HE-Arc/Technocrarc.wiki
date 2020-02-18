@@ -3,3 +3,4 @@
 * [Spleeter](https://github.com/deezer/spleeter)
 * [Spleeter python](https://github.com/deezer/spleeter/wiki/4.-API-Reference)
 * [Django return multiple files](https://stackoverflow.com/questions/42814732/how-to-return-multiple-files-in-httpresponse-django)
+* [Celery async task](https://realpython.com/asynchronous-tasks-with-django-and-celery/)
