@@ -7,7 +7,7 @@ INF 3 DLM A
 
 Web application for the 6th semester at HE-Arc. The aim is to split sounds in different tracks using artificial intelligence, more specifically Spleeter. And play the different tracks in the browser.  
 
-The first objective is to obtain a MVP and if possible implement the V.1 specifications.
+The principle objective is to obtain a MVP and if possible implement the V.1 and V.1.1 specifications.
 
 ## Structure
 
