@@ -10,3 +10,5 @@
 * [Django channels with auth](https://realpython.com/getting-started-with-django-channels/)
 * [Long task example](https://github.com/jayhale/channels-examples-bg-task)
 * [Django models](https://djangobook.com/mdj2-models/)
+* [Django auth](https://docs.djangoproject.com/fr/3.0/topics/auth/)
+* [Channels authentification](https://channels.readthedocs.io/en/latest/topics/authentication.html)
