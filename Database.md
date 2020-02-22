@@ -1,9 +1,6 @@
 # Relations
 
-* Users (for auth)
-* Imported sounds
-* Split sounds tracks
-* Effects
-* Tracks with effects and their values
+* User (for auth)
+* Sound
+* User_sound (FK table)
 
-TODO : UML
