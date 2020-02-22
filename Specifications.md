@@ -34,7 +34,7 @@ They are 3 principle stages:
 * Customisable tracks with effects
     * Display a list of available audio effects
     * Apply an effect to a track
-    * Store the tracks with their effects and values in the database
+    * Store the modified track in the database
 * Download the modified tracks
 
 ## V.1.1
