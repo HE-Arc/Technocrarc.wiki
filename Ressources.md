@@ -9,3 +9,4 @@
 * [Django channels and celery](https://vincenttide.com/blog/1/django-channels-and-celery-example/)
 * [Django channels with auth](https://realpython.com/getting-started-with-django-channels/)
 * [Long task example](https://github.com/jayhale/channels-examples-bg-task)
+* [Django models](https://djangobook.com/mdj2-models/)
