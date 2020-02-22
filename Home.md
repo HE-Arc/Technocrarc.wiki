@@ -1,6 +1,6 @@
 # Technocrarc
 
-Quentin Vallat, Luca Verardo, Jonas Freiburghaus
+Quentin Vallat, Luca Verardo, Jonas Freiburghaus  
 INF 3 DLM A
 
 ## Description
@@ -9,7 +9,7 @@ Web application for the 6th semester at HE-Arc. The aim is to split sounds in di
 
 The first objective is to obtain a MVP and if possible implement the V.1 specifications.
 
-*[UI models](https://github.com/HE-Arc/Technocrarc/wiki/Maquettes)
+*[UI models](https://github.com/HE-Arc/Technocrarc/wiki/UI-models)
 
 ## Specifications
 
