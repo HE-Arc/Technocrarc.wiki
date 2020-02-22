@@ -17,6 +17,7 @@ The first objective is to obtain a MVP and if possible implement the V.1 specifi
 * Display the split tracks in the browser
 * Play the track(s)
     * Mute track(s)
+* Authentification
 * Save sounds and split sounds in the database (by user)
 
 ### V.1
@@ -33,6 +34,7 @@ The first objective is to obtain a MVP and if possible implement the V.1 specifi
 
 ## Database
 
+* Users (for auth)
 * Imported sounds
 * Split sounds tracks
 * Effects
