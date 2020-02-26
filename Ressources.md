@@ -13,3 +13,4 @@
 * [Django auth](https://docs.djangoproject.com/fr/3.0/topics/auth/)
 * [Channels authentification](https://channels.readthedocs.io/en/latest/topics/authentication.html)
 * [Websocket security](https://channels.readthedocs.io/en/latest/topics/security.html)
+* [Serializer validation](https://www.django-rest-framework.org/api-guide/serializers/)
