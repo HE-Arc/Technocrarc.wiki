@@ -14,3 +14,4 @@
 * [Channels authentification](https://channels.readthedocs.io/en/latest/topics/authentication.html)
 * [Websocket security](https://channels.readthedocs.io/en/latest/topics/security.html)
 * [Serializer validation](https://www.django-rest-framework.org/api-guide/serializers/)
+* [Save method in json](https://stackoverflow.com/questions/36517173/how-to-store-a-javascript-function-in-json)
