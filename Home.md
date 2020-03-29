@@ -19,7 +19,7 @@ The principle objective is to obtain a MVP and if possible implement the V.1 and
 
 * [Django](https://www.djangoproject.com/)
 * [deezer/spleeter](https://github.com/deezer/spleeter)
-* [p5.sound](https://p5js.org/reference/#/libraries/p5.sound)
+* [Wavesurfer](https://wavesurfer-js.org/)
 * [Redis](https://redis.io/)
 * [Celery](http://www.celeryproject.org/)
 * [Channels](https://channels.readthedocs.io/en/latest/)
